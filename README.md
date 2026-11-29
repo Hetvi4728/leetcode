@@ -427,4 +427,12 @@ This repository includes:
 |  |
 | ------- |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/Hetvi4728/leetcode/tree/master/3947-maximum-number-of-items-from-sale-ii) |
+## Union-Find
+|  |
+| ------- |
+| [2076-process-restricted-friend-requests](https://github.com/Hetvi4728/leetcode/tree/master/2076-process-restricted-friend-requests) |
+## Graph Theory
+|  |
+| ------- |
+| [2076-process-restricted-friend-requests](https://github.com/Hetvi4728/leetcode/tree/master/2076-process-restricted-friend-requests) |
 <!---LeetCode Topics End-->
