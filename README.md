@@ -119,6 +119,7 @@ This repository includes:
 | [0258-add-digits](https://github.com/Hetvi4728/leetcode/tree/master/0258-add-digits) |
 | [0263-ugly-number](https://github.com/Hetvi4728/leetcode/tree/master/0263-ugly-number) |
 | [0268-missing-number](https://github.com/Hetvi4728/leetcode/tree/master/0268-missing-number) |
+| [0319-bulb-switcher](https://github.com/Hetvi4728/leetcode/tree/master/0319-bulb-switcher) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Hetvi4728/leetcode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0509-fibonacci-number](https://github.com/Hetvi4728/leetcode/tree/master/0509-fibonacci-number) |
 | [0728-self-dividing-numbers](https://github.com/Hetvi4728/leetcode/tree/master/0728-self-dividing-numbers) |
@@ -254,6 +255,7 @@ This repository includes:
 ## Brainteaser
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/Hetvi4728/leetcode/tree/master/0319-bulb-switcher) |
 | [1025-divisor-game](https://github.com/Hetvi4728/leetcode/tree/master/1025-divisor-game) |
 ## Game Theory
 |  |
