@@ -122,6 +122,7 @@ This repository includes:
 | [0319-bulb-switcher](https://github.com/Hetvi4728/leetcode/tree/master/0319-bulb-switcher) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Hetvi4728/leetcode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0509-fibonacci-number](https://github.com/Hetvi4728/leetcode/tree/master/0509-fibonacci-number) |
+| [0672-bulb-switcher-ii](https://github.com/Hetvi4728/leetcode/tree/master/0672-bulb-switcher-ii) |
 | [0728-self-dividing-numbers](https://github.com/Hetvi4728/leetcode/tree/master/0728-self-dividing-numbers) |
 | [1025-divisor-game](https://github.com/Hetvi4728/leetcode/tree/master/1025-divisor-game) |
 | [1103-distribute-candies-to-people](https://github.com/Hetvi4728/leetcode/tree/master/1103-distribute-candies-to-people) |
@@ -194,6 +195,7 @@ This repository includes:
 | [0231-power-of-two](https://github.com/Hetvi4728/leetcode/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/Hetvi4728/leetcode/tree/master/0268-missing-number) |
 | [0389-find-the-difference](https://github.com/Hetvi4728/leetcode/tree/master/0389-find-the-difference) |
+| [0672-bulb-switcher-ii](https://github.com/Hetvi4728/leetcode/tree/master/0672-bulb-switcher-ii) |
 ## Hash Table
 |  |
 | ------- |
@@ -399,6 +401,7 @@ This repository includes:
 | [0145-binary-tree-postorder-traversal](https://github.com/Hetvi4728/leetcode/tree/master/0145-binary-tree-postorder-traversal) |
 | [0257-binary-tree-paths](https://github.com/Hetvi4728/leetcode/tree/master/0257-binary-tree-paths) |
 | [0671-second-minimum-node-in-a-binary-tree](https://github.com/Hetvi4728/leetcode/tree/master/0671-second-minimum-node-in-a-binary-tree) |
+| [0672-bulb-switcher-ii](https://github.com/Hetvi4728/leetcode/tree/master/0672-bulb-switcher-ii) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/Hetvi4728/leetcode/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [0965-univalued-binary-tree](https://github.com/Hetvi4728/leetcode/tree/master/0965-univalued-binary-tree) |
 | [1202-smallest-string-with-swaps](https://github.com/Hetvi4728/leetcode/tree/master/1202-smallest-string-with-swaps) |
@@ -433,6 +436,7 @@ This repository includes:
 | [0104-maximum-depth-of-binary-tree](https://github.com/Hetvi4728/leetcode/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/Hetvi4728/leetcode/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/Hetvi4728/leetcode/tree/master/0112-path-sum) |
+| [0672-bulb-switcher-ii](https://github.com/Hetvi4728/leetcode/tree/master/0672-bulb-switcher-ii) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/Hetvi4728/leetcode/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [0965-univalued-binary-tree](https://github.com/Hetvi4728/leetcode/tree/master/0965-univalued-binary-tree) |
 | [1202-smallest-string-with-swaps](https://github.com/Hetvi4728/leetcode/tree/master/1202-smallest-string-with-swaps) |
