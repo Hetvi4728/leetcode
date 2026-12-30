@@ -71,6 +71,7 @@ This repository includes:
 | [1480-running-sum-of-1d-array](https://github.com/Hetvi4728/leetcode/tree/master/1480-running-sum-of-1d-array) |
 | [1929-concatenation-of-array](https://github.com/Hetvi4728/leetcode/tree/master/1929-concatenation-of-array) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Hetvi4728/leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Hetvi4728/leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2104-sum-of-subarray-ranges](https://github.com/Hetvi4728/leetcode/tree/master/2104-sum-of-subarray-ranges) |
 | [2256-minimum-average-difference](https://github.com/Hetvi4728/leetcode/tree/master/2256-minimum-average-difference) |
 | [2301-match-substring-after-replacement](https://github.com/Hetvi4728/leetcode/tree/master/2301-match-substring-after-replacement) |
@@ -215,6 +216,7 @@ This repository includes:
 | [0389-find-the-difference](https://github.com/Hetvi4728/leetcode/tree/master/0389-find-the-difference) |
 | [1202-smallest-string-with-swaps](https://github.com/Hetvi4728/leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/Hetvi4728/leetcode/tree/master/1357-apply-discount-every-n-orders) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Hetvi4728/leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2262-total-appeal-of-a-string](https://github.com/Hetvi4728/leetcode/tree/master/2262-total-appeal-of-a-string) |
 | [2301-match-substring-after-replacement](https://github.com/Hetvi4728/leetcode/tree/master/2301-match-substring-after-replacement) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/Hetvi4728/leetcode/tree/master/3331-find-subtree-sizes-after-changes) |
@@ -253,6 +255,7 @@ This repository includes:
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Hetvi4728/leetcode/tree/master/0169-majority-element) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Hetvi4728/leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Hetvi4728/leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Prefix Sum
 |  |
@@ -287,6 +290,7 @@ This repository includes:
 | [1202-smallest-string-with-swaps](https://github.com/Hetvi4728/leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1844-replace-all-digits-with-characters](https://github.com/Hetvi4728/leetcode/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Hetvi4728/leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Hetvi4728/leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/Hetvi4728/leetcode/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Hetvi4728/leetcode/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2262-total-appeal-of-a-string](https://github.com/Hetvi4728/leetcode/tree/master/2262-total-appeal-of-a-string) |
