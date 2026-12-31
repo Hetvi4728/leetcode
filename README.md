@@ -497,6 +497,7 @@ This repository includes:
 ## Graph Theory
 |  |
 | ------- |
+| [1791-find-center-of-star-graph](https://github.com/Hetvi4728/leetcode/tree/master/1791-find-center-of-star-graph) |
 | [2076-process-restricted-friend-requests](https://github.com/Hetvi4728/leetcode/tree/master/2076-process-restricted-friend-requests) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Hetvi4728/leetcode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Combinatorics
